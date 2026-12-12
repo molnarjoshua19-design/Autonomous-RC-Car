@@ -1,0 +1,15 @@
+{
+  "best_epoch": 6,
+  "best_validation_iou": 0.9463715688417945,
+  "training_duration_seconds": 106.1929988861084,
+  "best_checkpoint": "models/unet_test_v6b_best.pth",
+  "final_checkpoint": "models/unet_test_v6b.pth",
+  "images": 31,
+  "test_loss": 0.020549367978087357,
+  "mean_iou": 0.9789943533844377,
+  "mean_dice": 0.989317462756161,
+  "mean_pixel_accuracy": 0.9923403897849461,
+  "average_inference_ms": 1.9604486129655045,
+  "median_inference_ms": 1.9334270000399556,
+  "p95_inference_ms": 2.1226045000730664
+}

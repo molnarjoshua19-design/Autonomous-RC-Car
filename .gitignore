@@ -1,0 +1,41 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# Raw data and recordings
+dataset/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Generated outputs
+results/generated/
+results/runs/
+results/tmp/
+*.csv
+*.jsonl
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# Experimental checkpoints; the final V6B file is explicitly kept
+models/*.pth
+models/*.pt
+!models/unet_test_v6b_best.pth
+checkpoints/
+experimental/
