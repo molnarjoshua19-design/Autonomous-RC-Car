@@ -1,0 +1,5 @@
+path: /home/caleb/Projects/deep-learning/rc-cones/data/cones
+train: images/train
+val: images/val
+names:
+  0: cone
