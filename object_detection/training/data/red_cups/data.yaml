@@ -1,4 +1,3 @@
-path: /home/caleb/Projects/deep-learning/rc-cones/data/red_cups
 train: images/train
 val: images/val
 names:
